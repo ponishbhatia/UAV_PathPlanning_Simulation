@@ -22,7 +22,6 @@ def plot_map(path=None, save_path="results/path_plot.png"):
     path =path[::2]
     fig, ax = plt.subplots()
 
-    # obstacle
     circle = plt.Circle(obstacle_center, obstacle_radius, color='red')
     ax.add_patch(circle)
 
@@ -32,18 +31,15 @@ def plot_map(path=None, save_path="results/path_plot.png"):
     if path:
         path = np.array(path)
 
-        # -------- SMOOTHING --------
         if len(path) > 3:
             try:
-                # parameterize
                 tck, _ = splprep([path[:,0], path[:,1]], s=3)
 
                 u_new = np.linspace(0, 1, 300)
                 x_smooth, y_smooth = splev(u_new, tck)
 
                 ax.plot(x_smooth, y_smooth, 'k-', label='Smoothed Path')
-            except:
-                # fallback if spline fails
+            except: #if spline fails, was happening randomly fsr
                 ax.plot(path[:,0], path[:,1], 'k-', label='Planned Path')
         else:
             ax.plot(path[:,0], path[:,1], 'k-', label='Planned Path')

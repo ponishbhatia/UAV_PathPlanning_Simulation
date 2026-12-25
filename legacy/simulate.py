@@ -74,8 +74,13 @@ from map_setup import obstacle_center, obstacle_radius
 
 circle = plt.Circle(obstacle_center, obstacle_radius, color='red')
 ax.add_patch(circle)
+ax.set_title("UAV Formation for Minimum Time")
 
 points = [ax.plot([], [], 'bo')[0] for _ in drones]
+
+handles, labels = ax.get_legend_handles_labels()
+by_label = dict(zip(labels, handles))
+ax.legend(by_label.values(), by_label.keys())
 
 def update(frame):
     for i, drone in enumerate(drones):
@@ -85,7 +90,36 @@ def update(frame):
 
 ani = FuncAnimation(fig, update, frames=len(drones[0]), interval=40)
 
-ani.save("results/formation_animation.gif", writer='pillow')
+ani.save("results/formation_animation_minimum_time.gif", writer='pillow')
+
+drones = apply_formation(x2, y2, t2)
+drones = smooth_drones(drones, s=5)   
+
+fig, ax = plt.subplots()
+ax.set_xlim(0,100)
+ax.set_ylim(0,100)
+
+from map_setup import obstacle_center, obstacle_radius
+
+circle = plt.Circle(obstacle_center, obstacle_radius, color='red')
+ax.add_patch(circle)
+ax.set_title("UAV Formation for Minimum Energy")
+
+points = [ax.plot([], [], 'bo')[0] for _ in drones]
+
+handles, labels = ax.get_legend_handles_labels()
+by_label = dict(zip(labels, handles))
+ax.legend(by_label.values(), by_label.keys())
+
+def update(frame):
+    for i, drone in enumerate(drones):
+        x, y, _ = drone[frame]
+        points[i].set_data([x], [y])
+    return points
+
+ani = FuncAnimation(fig, update, frames=len(drones[0]), interval=40)
+
+ani.save("results/formation_animation_minimum_energy.gif", writer='pillow')
 
 print("Min-Time -> Time:", T1, "Distance:", d1, "Energy:", e1)
 print("Min-Energy -> Time:", T2, "Distance:", d2, "Energy:", e2)

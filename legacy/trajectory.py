@@ -12,13 +12,11 @@ def compute_velocity(x, y, t):
     vx = np.zeros(n)
     vy = np.zeros(n)
 
-    # forward difference for all except last
     for i in range(n - 1):
         dt = t[i+1] - t[i]
         vx[i] = (x[i+1] - x[i]) / dt
         vy[i] = (y[i+1] - y[i]) / dt
 
-    # last point = same as second last
     vx[-1] = vx[-2]
     vy[-1] = vy[-2]
 
@@ -28,27 +26,58 @@ def compute_velocity(x, y, t):
 
     return vx, vy, speed
 
+import numpy as np
+from scipy.interpolate import splprep, splev
+
 def generate_min_energy_trajectory(path, total_time=10):
+
     path = np.array(path)
 
-    # distances
-    segment_lengths = np.sqrt(np.sum(np.diff(path, axis=0)**2, axis=1))
-    s = np.insert(np.cumsum(segment_lengths), 0, 0)
-    s = s / s[-1]
+    # ---------- Smooth the geometric path ----------
+    tck, _ = splprep([path[:,0], path[:,1]], s=3)
 
-    # time parameter
-    t = np.linspace(0, 1, 300)
+    u_fine = np.linspace(0, 1, 500)
+    x_s, y_s = splev(u_fine, tck)
 
-    # minimum-energy scaling (smooth acceleration)
-    u = 3*t**2 - 2*t**3
+    x_s = np.array(x_s)
+    y_s = np.array(y_s)
 
-    # interpolate along path
-    x = np.interp(u, s, path[:,0])
-    y = np.interp(u, s, path[:,1])
+    # ---------- First derivatives ----------
+    dx = np.gradient(x_s)
+    dy = np.gradient(y_s)
 
-    t_real = t * total_time
+    # ---------- Second derivatives ----------
+    ddx = np.gradient(dx)
+    ddy = np.gradient(dy)
 
-    return x, y, t_real
+    # ---------- Curvature ----------
+    curvature = np.abs(dx * ddy - dy * ddx) / ((dx**2 + dy**2)**1.5 + 1e-6)
+
+    # ---------- Radius of curvature ----------
+    radius = 1 / (curvature + 1e-6)
+
+    # ---------- Velocity profile ----------
+    # v^2 / r ≈ constant
+    velocity = np.sqrt(radius)
+
+    # normalize velocity
+    velocity = velocity / np.max(velocity)
+
+    # avoid extremely small speeds
+    velocity = 0.2 + 0.8 * velocity
+
+    # ---------- Arc length ----------
+    ds = np.sqrt(np.diff(x_s)**2 + np.diff(y_s)**2)
+
+    # ---------- Time computation ----------
+    dt = ds / velocity[:-1]
+
+    t = np.insert(np.cumsum(dt), 0, 0)
+
+    # normalize to desired total time
+    t = total_time * t / t[-1]
+
+    return x_s, y_s, t
 
 def generate_trajectory(path, total_time=10, mode="time"):
     path = np.array(path)

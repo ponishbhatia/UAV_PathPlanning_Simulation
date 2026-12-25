@@ -1,0 +1,1016 @@
+{
+  "planning": [
+    {
+      "letter": "A",
+      "planner": "dijkstra",
+      "runs": 1,
+      "reference_length": 91.16876423814347,
+      "raw_length": [
+        98.08326112068522,
+        0.0
+      ],
+      "length": [
+        91.47881687465011,
+        0.0
+      ],
+      "smooth_length": [
+        90.91849070227582,
+        0.0
+      ],
+      "seconds": [
+        0.6128725599999996,
+        0.0
+      ],
+      "nodes": [
+        7008.0,
+        0.0
+      ],
+      "max_curvature": [
+        0.03525209055397173,
+        0.0
+      ],
+      "min_clearance": 1.537861252221056,
+      "above_reference_pct": 0.34008647489918165
+    },
+    {
+      "letter": "A",
+      "planner": "astar",
+      "runs": 1,
+      "reference_length": 91.16876423814347,
+      "raw_length": [
+        98.08326112068522,
+        0.0
+      ],
+      "length": [
+        91.33351679972269,
+        0.0
+      ],
+      "smooth_length": [
+        90.89945184151851,
+        0.0
+      ],
+      "seconds": [
+        0.31681110899999965,
+        0.0
+      ],
+      "nodes": [
+        1860.0,
+        0.0
+      ],
+      "max_curvature": [
+        0.03607666711074609,
+        0.0
+      ],
+      "min_clearance": 1.5347192385670088,
+      "above_reference_pct": 0.18071163183572825
+    },
+    {
+      "letter": "A",
+      "planner": "rrtstar",
+      "runs": 20,
+      "reference_length": 91.16876423814347,
+      "raw_length": [
+        93.65474522630123,
+        0.825621559677936
+      ],
+      "length": [
+        91.98089791500266,
+        0.5278460156253565
+      ],
+      "smooth_length": [
+        91.37139656472094,
+        0.42690525421909115
+      ],
+      "seconds": [
+        0.5226314909999992,
+        0.04751651803131887
+      ],
+      "nodes": [
+        2539.2,
+        22.28811342397557
+      ],
+      "max_curvature": [
+        0.0548576789064812,
+        0.021027504597836595
+      ],
+      "min_clearance": 1.3073832995813355,
+      "above_reference_pct": 0.8908025502438521
+    },
+    {
+      "letter": "I",
+      "planner": "dijkstra",
+      "runs": 1,
+      "reference_length": 91.71637123141873,
+      "raw_length": [
+        98.9116882454314,
+        0.0
+      ],
+      "length": [
+        92.03954960992067,
+        0.0
+      ],
+      "smooth_length": [
+        91.38415490827254,
+        0.0
+      ],
+      "seconds": [
+        0.5096023140000057,
+        0.0
+      ],
+      "nodes": [
+        7288.0,
+        0.0
+      ],
+      "max_curvature": [
+        0.05362854453815859,
+        0.0
+      ],
+      "min_clearance": 1.4673053230929565,
+      "above_reference_pct": 0.35236716647510935
+    },
+    {
+      "letter": "I",
+      "planner": "astar",
+      "runs": 1,
+      "reference_length": 91.71637123141873,
+      "raw_length": [
+        98.91168824543144,
+        0.0
+      ],
+      "length": [
+        91.88655147666904,
+        0.0
+      ],
+      "smooth_length": [
+        91.36972673452374,
+        0.0
+      ],
+      "seconds": [
+        0.3058539509999889,
+        0.0
+      ],
+      "nodes": [
+        2197.0,
+        0.0
+      ],
+      "max_curvature": [
+        0.05427180373897636,
+        0.0
+      ],
+      "min_clearance": 1.4667606599617713,
+      "above_reference_pct": 0.18555056525395575
+    },
+    {
+      "letter": "I",
+      "planner": "rrtstar",
+      "runs": 20,
+      "reference_length": 91.71637123141873,
+      "raw_length": [
+        93.99721247636877,
+        0.830916512347565
+      ],
+      "length": [
+        92.19233730112997,
+        0.20971225535454086
+      ],
+      "smooth_length": [
+        91.54345899743072,
+        0.2149828453154777
+      ],
+      "seconds": [
+        0.5755998104999996,
+        0.13382268780634934
+      ],
+      "nodes": [
+        2544.85,
+        23.97973102434637
+      ],
+      "max_curvature": [
+        0.050397665404440926,
+        0.010951590623064042
+      ],
+      "min_clearance": 1.2300561911167414,
+      "above_reference_pct": 0.5189543189735302
+    },
+    {
+      "letter": "T",
+      "planner": "dijkstra",
+      "runs": 1,
+      "reference_length": 90.48982067958423,
+      "raw_length": [
+        97.25483399593904,
+        0.0
+      ],
+      "length": [
+        90.7347390717176,
+        0.0
+      ],
+      "smooth_length": [
+        90.2590910714759,
+        0.0
+      ],
+      "seconds": [
+        0.7864083529999988,
+        0.0
+      ],
+      "nodes": [
+        6959.0,
+        0.0
+      ],
+      "max_curvature": [
+        0.03552178247126115,
+        0.0
+      ],
+      "min_clearance": 1.4813666180354268,
+      "above_reference_pct": 0.27065850091647636
+    },
+    {
+      "letter": "T",
+      "planner": "astar",
+      "runs": 1,
+      "reference_length": 90.48982067958423,
+      "raw_length": [
+        97.25483399593904,
+        0.0
+      ],
+      "length": [
+        90.67861572906638,
+        0.0
+      ],
+      "smooth_length": [
+        90.33663502174119,
+        0.0
+      ],
+      "seconds": [
+        0.3717968459999952,
+        0.0
+      ],
+      "nodes": [
+        1630.0,
+        0.0
+      ],
+      "max_curvature": [
+        0.03552276874406162,
+        0.0
+      ],
+      "min_clearance": 1.6628170953053107,
+      "above_reference_pct": 0.20863678153442144
+    },
+    {
+      "letter": "T",
+      "planner": "rrtstar",
+      "runs": 20,
+      "reference_length": 90.48982067958423,
+      "raw_length": [
+        93.28062465244722,
+        0.9994324811120673
+      ],
+      "length": [
+        91.08952112136305,
+        0.6278644482864294
+      ],
+      "smooth_length": [
+        90.54101957253295,
+        0.543466911206011
+      ],
+      "seconds": [
+        0.5062025055500051,
+        0.07897023435620688
+      ],
+      "nodes": [
+        2539.35,
+        25.21958564290857
+      ],
+      "max_curvature": [
+        0.041641024119699416,
+        0.008791345574247622
+      ],
+      "min_clearance": 1.3967454753029145,
+      "above_reference_pct": 0.6627269645083089
+    },
+    {
+      "letter": "K",
+      "planner": "dijkstra",
+      "runs": 1,
+      "reference_length": 91.87871822321486,
+      "raw_length": [
+        98.91168824543142,
+        0.0
+      ],
+      "length": [
+        92.20268597348148,
+        0.0
+      ],
+      "smooth_length": [
+        91.57985246448314,
+        0.0
+      ],
+      "seconds": [
+        0.9020395590000021,
+        0.0
+      ],
+      "nodes": [
+        7171.0,
+        0.0
+      ],
+      "max_curvature": [
+        0.044386123948769125,
+        0.0
+      ],
+      "min_clearance": 1.5025996687681307,
+      "above_reference_pct": 0.35260368944149967
+    },
+    {
+      "letter": "K",
+      "planner": "astar",
+      "runs": 1,
+      "reference_length": 91.87871822321486,
+      "raw_length": [
+        98.91168824543142,
+        0.0
+      ],
+      "length": [
+        92.0355027988353,
+        0.0
+      ],
+      "smooth_length": [
+        91.56206349320158,
+        0.0
+      ],
+      "seconds": [
+        0.4473701849999827,
+        0.0
+      ],
+      "nodes": [
+        2137.0,
+        0.0
+      ],
+      "max_curvature": [
+        0.045106807073850966,
+        0.0
+      ],
+      "min_clearance": 1.4796591921615914,
+      "above_reference_pct": 0.1706429722272862
+    },
+    {
+      "letter": "K",
+      "planner": "rrtstar",
+      "runs": 20,
+      "reference_length": 91.87871822321486,
+      "raw_length": [
+        94.25304397988246,
+        0.7027127813295404
+      ],
+      "length": [
+        92.33651763210688,
+        0.19115825518146368
+      ],
+      "smooth_length": [
+        91.70597442599056,
+        0.1840866639804284
+      ],
+      "seconds": [
+        0.5556700302500033,
+        0.1990929501494364
+      ],
+      "nodes": [
+        2521.8,
+        23.485314560380065
+      ],
+      "max_curvature": [
+        0.044643771513883414,
+        0.008488164983148902
+      ],
+      "min_clearance": 1.2434943605665083,
+      "above_reference_pct": 0.4982649058945521
+    },
+    {
+      "letter": "W",
+      "planner": "dijkstra",
+      "runs": 1,
+      "reference_length": 91.56232407760274,
+      "raw_length": [
+        98.91168824543142,
+        0.0
+      ],
+      "length": [
+        91.90700605575415,
+        0.0
+      ],
+      "smooth_length": [
+        91.17905927110529,
+        0.0
+      ],
+      "seconds": [
+        0.39313386300000275,
+        0.0
+      ],
+      "nodes": [
+        6994.0,
+        0.0
+      ],
+      "max_curvature": [
+        0.056728856680611936,
+        0.0
+      ],
+      "min_clearance": 1.4037811846128285,
+      "above_reference_pct": 0.3764452045355249
+    },
+    {
+      "letter": "W",
+      "planner": "astar",
+      "runs": 1,
+      "reference_length": 91.56232407760274,
+      "raw_length": [
+        98.91168824543142,
+        0.0
+      ],
+      "length": [
+        92.29990597215657,
+        0.0
+      ],
+      "smooth_length": [
+        91.79842231239935,
+        0.0
+      ],
+      "seconds": [
+        0.3079050700000039,
+        0.0
+      ],
+      "nodes": [
+        2124.0,
+        0.0
+      ],
+      "max_curvature": [
+        0.03462803512220313,
+        0.0
+      ],
+      "min_clearance": 1.4751496847054533,
+      "above_reference_pct": 0.8055517397403511
+    },
+    {
+      "letter": "W",
+      "planner": "rrtstar",
+      "runs": 20,
+      "reference_length": 91.56232407760274,
+      "raw_length": [
+        94.07322771449631,
+        0.6832015610286979
+      ],
+      "length": [
+        92.2206850663219,
+        0.3424628217855955
+      ],
+      "smooth_length": [
+        91.56319742591049,
+        0.3526618015268928
+      ],
+      "seconds": [
+        0.4926965929999952,
+        0.05456180635877175
+      ],
+      "nodes": [
+        2518.4,
+        24.542615997484866
+      ],
+      "max_curvature": [
+        0.048554587208328184,
+        0.009426664473500017
+      ],
+      "min_clearance": 1.254898162239778,
+      "above_reference_pct": 0.71903044767756
+    }
+  ],
+  "trajectories": [
+    {
+      "letter": "A",
+      "planner": "dijkstra",
+      "kind": "min-time",
+      "time": 11.591853045097812,
+      "distance": 90.91847989819215,
+      "energy_per_drone": 105.96771329041457,
+      "energy_swarm": 1165.6448461945602,
+      "energy_from_positions": 105.74384149847099,
+      "peak_speed": 10.0,
+      "peak_accel": 4.0,
+      "min_clearance": 1.5378639119901116,
+      "min_spacing": 1.5999999999999943,
+      "max_offset_error": 3.419486915845482e-14
+    },
+    {
+      "letter": "A",
+      "planner": "dijkstra",
+      "kind": "min-energy",
+      "time": 17.38798748227689,
+      "distance": 90.91848581038619,
+      "energy_per_drone": 28.521156571809968,
+      "energy_swarm": 313.73272228990965,
+      "energy_from_positions": 28.47418214505153,
+      "peak_speed": 6.941243396048785,
+      "peak_accel": 2.164755765211567,
+      "min_clearance": 1.537852532514533,
+      "min_spacing": 1.5999999999999943,
+      "max_offset_error": 3.419486915845482e-14
+    },
+    {
+      "letter": "A",
+      "planner": "astar",
+      "kind": "min-time",
+      "time": 11.589945214280718,
+      "distance": 90.8994410509607,
+      "energy_per_drone": 105.93089093491531,
+      "energy_swarm": 1165.2398002840685,
+      "energy_from_positions": 105.69053229187365,
+      "peak_speed": 10.0,
+      "peak_accel": 4.0,
+      "min_clearance": 1.534719241348867,
+      "min_spacing": 1.5999999999999943,
+      "max_offset_error": 3.419486915845482e-14
+    },
+    {
+      "letter": "A",
+      "planner": "astar",
+      "kind": "min-energy",
+      "time": 17.385144487775275,
+      "distance": 90.8994469656285,
+      "energy_per_drone": 28.496748486685235,
+      "energy_swarm": 313.46423335353757,
+      "energy_from_positions": 28.449773069293418,
+      "peak_speed": 6.93649187810302,
+      "peak_accel": 2.1639421777215846,
+      "min_clearance": 1.5347182909872163,
+      "min_spacing": 1.5999999999999943,
+      "max_offset_error": 3.419486915845482e-14
+    },
+    {
+      "letter": "A",
+      "planner": "rrtstar",
+      "kind": "min-time",
+      "time": 11.58265696248399,
+      "distance": 90.82652276943602,
+      "energy_per_drone": 105.34447684521987,
+      "energy_swarm": 1158.7892452974186,
+      "energy_from_positions": 105.11907873641621,
+      "peak_speed": 10.0,
+      "peak_accel": 4.0,
+      "min_clearance": 1.432596026403731,
+      "min_spacing": 1.5999999999999943,
+      "max_offset_error": 3.419486915845482e-14
+    },
+    {
+      "letter": "A",
+      "planner": "rrtstar",
+      "kind": "min-energy",
+      "time": 17.37427879198744,
+      "distance": 90.82652848505508,
+      "energy_per_drone": 28.363539280628142,
+      "energy_swarm": 311.9989320869096,
+      "energy_from_positions": 28.316741072115274,
+      "peak_speed": 6.9336447857870045,
+      "peak_accel": 2.159601463774769,
+      "min_clearance": 1.4325624081220916,
+      "min_spacing": 1.5999999999999943,
+      "max_offset_error": 3.419486915845482e-14
+    },
+    {
+      "letter": "I",
+      "planner": "dijkstra",
+      "kind": "min-time",
+      "time": 11.760328891946333,
+      "distance": 91.3841439310394,
+      "energy_per_drone": 110.12585739039622,
+      "energy_swarm": 1211.3844312943584,
+      "energy_from_positions": 109.87342365395469,
+      "peak_speed": 10.0,
+      "peak_accel": 4.0,
+      "min_clearance": 1.4673067091151264,
+      "min_spacing": 1.6666666666666643,
+      "max_offset_error": 3.419486915845482e-14
+    },
+    {
+      "letter": "I",
+      "planner": "dijkstra",
+      "kind": "min-energy",
+      "time": 17.64073600201212,
+      "distance": 91.3841496324543,
+      "energy_per_drone": 28.770200798927604,
+      "energy_swarm": 316.47220878820366,
+      "energy_from_positions": 28.723565036366505,
+      "peak_speed": 6.879726501227448,
+      "peak_accel": 2.158127382057053,
+      "min_clearance": 1.46728185098919,
+      "min_spacing": 1.6666666666666643,
+      "max_offset_error": 3.419486915845482e-14
+    },
+    {
+      "letter": "I",
+      "planner": "astar",
+      "kind": "min-time",
+      "time": 11.76429515940584,
+      "distance": 91.36971582218266,
+      "energy_per_drone": 110.18282758617887,
+      "energy_swarm": 1212.0111034479676,
+      "energy_from_positions": 109.92966310124483,
+      "peak_speed": 10.0,
+      "peak_accel": 4.0,
+      "min_clearance": 1.4667894226054976,
+      "min_spacing": 1.6666666666666643,
+      "max_offset_error": 3.419486915845482e-14
+    },
+    {
+      "letter": "I",
+      "planner": "astar",
+      "kind": "min-energy",
+      "time": 17.64674386086715,
+      "distance": 91.3697214622839,
+      "energy_per_drone": 28.730244878424635,
+      "energy_swarm": 316.03269366267097,
+      "energy_from_positions": 28.683441738291396,
+      "peak_speed": 6.872300566225923,
+      "peak_accel": 2.1562170633676,
+      "min_clearance": 1.466773507777603,
+      "min_spacing": 1.6666666666666643,
+      "max_offset_error": 3.419486915845482e-14
+    },
+    {
+      "letter": "I",
+      "planner": "rrtstar",
+      "kind": "min-time",
+      "time": 11.70546573712907,
+      "distance": 91.34229054389881,
+      "energy_per_drone": 109.21590690105391,
+      "energy_swarm": 1201.374975911593,
+      "energy_from_positions": 108.9739000399356,
+      "peak_speed": 10.0,
+      "peak_accel": 4.0,
+      "min_clearance": 1.3905087023101697,
+      "min_spacing": 1.6666666666666572,
+      "max_offset_error": 3.419486915845482e-14
+    },
+    {
+      "letter": "I",
+      "planner": "rrtstar",
+      "kind": "min-energy",
+      "time": 17.55848349285614,
+      "distance": 91.34229658646152,
+      "energy_per_drone": 28.87055713721751,
+      "energy_swarm": 317.5761285093926,
+      "energy_from_positions": 28.823482041443217,
+      "peak_speed": 6.915875595109316,
+      "peak_accel": 2.1671227229175276,
+      "min_clearance": 1.3905089854485269,
+      "min_spacing": 1.6666666666666572,
+      "max_offset_error": 3.419486915845482e-14
+    },
+    {
+      "letter": "T",
+      "planner": "dijkstra",
+      "kind": "min-time",
+      "time": 11.52591124349827,
+      "distance": 90.25908128068306,
+      "energy_per_drone": 103.5272311530428,
+      "energy_swarm": 1138.799542683471,
+      "energy_from_positions": 103.2957489255282,
+      "peak_speed": 10.0,
+      "peak_accel": 4.0,
+      "min_clearance": 1.4813656481799953,
+      "min_spacing": 1.6666666666666643,
+      "max_offset_error": 2.842170943040401e-14
+    },
+    {
+      "letter": "T",
+      "planner": "dijkstra",
+      "kind": "min-energy",
+      "time": 17.28915811542972,
+      "distance": 90.25908653108009,
+      "energy_per_drone": 27.800364188675836,
+      "energy_swarm": 305.8040060754342,
+      "energy_from_positions": 27.754319719559607,
+      "peak_speed": 6.971648071028333,
+      "peak_accel": 2.143791504843924,
+      "min_clearance": 1.4813505281781634,
+      "min_spacing": 1.6666666666666643,
+      "max_offset_error": 2.842170943040401e-14
+    },
+    {
+      "letter": "T",
+      "planner": "astar",
+      "kind": "min-time",
+      "time": 11.533666698464975,
+      "distance": 90.33662516270824,
+      "energy_per_drone": 103.69223075611934,
+      "energy_swarm": 1140.6145383173127,
+      "energy_from_positions": 103.46517968582097,
+      "peak_speed": 10.0,
+      "peak_accel": 4.0,
+      "min_clearance": 1.662816077622935,
+      "min_spacing": 1.6666666666666643,
+      "max_offset_error": 2.842170943040401e-14
+    },
+    {
+      "letter": "T",
+      "planner": "astar",
+      "kind": "min-energy",
+      "time": 17.300815895565066,
+      "distance": 90.33663043580182,
+      "energy_per_drone": 27.87042269578423,
+      "energy_swarm": 306.5746496536265,
+      "energy_from_positions": 27.82433988586181,
+      "peak_speed": 6.927198584489934,
+      "peak_accel": 2.1454026109765145,
+      "min_clearance": 1.6628306729883509,
+      "min_spacing": 1.6666666666666643,
+      "max_offset_error": 2.842170943040401e-14
+    },
+    {
+      "letter": "T",
+      "planner": "rrtstar",
+      "kind": "min-time",
+      "time": 11.515228952095788,
+      "distance": 90.15222611606734,
+      "energy_per_drone": 102.23864971915499,
+      "energy_swarm": 1124.6251469107049,
+      "energy_from_positions": 102.0089343866613,
+      "peak_speed": 10.0,
+      "peak_accel": 4.0,
+      "min_clearance": 1.4280252432555116,
+      "min_spacing": 1.6666666666666643,
+      "max_offset_error": 2.842170943040401e-14
+    },
+    {
+      "letter": "T",
+      "planner": "rrtstar",
+      "kind": "min-energy",
+      "time": 17.27318972637804,
+      "distance": 90.15223104008649,
+      "energy_per_drone": 27.390207440393482,
+      "energy_swarm": 301.2922818443283,
+      "energy_from_positions": 27.344796735288856,
+      "peak_speed": 6.971842854940273,
+      "peak_accel": 2.129025109041314,
+      "min_clearance": 1.4280424078763616,
+      "min_spacing": 1.6666666666666643,
+      "max_offset_error": 2.842170943040401e-14
+    },
+    {
+      "letter": "K",
+      "planner": "dijkstra",
+      "kind": "min-time",
+      "time": 11.684508612089925,
+      "distance": 91.57984080085535,
+      "energy_per_drone": 108.92624720104216,
+      "energy_swarm": 1198.1887192114636,
+      "energy_from_positions": 108.67976007052395,
+      "peak_speed": 10.0,
+      "peak_accel": 4.0,
+      "min_clearance": 1.5026026827546808,
+      "min_spacing": 2.2903177848402505,
+      "max_offset_error": 3.019806626980426e-14
+    },
+    {
+      "letter": "K",
+      "planner": "dijkstra",
+      "kind": "min-energy",
+      "time": 17.5271402275722,
+      "distance": 91.57984723921562,
+      "energy_per_drone": 29.09046019228181,
+      "energy_swarm": 319.9950621150999,
+      "energy_from_positions": 29.042931065650166,
+      "peak_speed": 6.979733853261227,
+      "peak_accel": 2.177638963406027,
+      "min_clearance": 1.5026033008910105,
+      "min_spacing": 2.2903177848402505,
+      "max_offset_error": 3.019806626980426e-14
+    },
+    {
+      "letter": "K",
+      "planner": "astar",
+      "kind": "min-time",
+      "time": 11.689214226204076,
+      "distance": 91.56205194225744,
+      "energy_per_drone": 108.82033199874171,
+      "energy_swarm": 1197.0236519861587,
+      "energy_from_positions": 108.57860977131648,
+      "peak_speed": 10.0,
+      "peak_accel": 4.0,
+      "min_clearance": 1.4796730912510903,
+      "min_spacing": 2.2903177848402505,
+      "max_offset_error": 3.019806626980426e-14
+    },
+    {
+      "letter": "K",
+      "planner": "astar",
+      "kind": "min-energy",
+      "time": 17.534238378546,
+      "distance": 91.56205829474004,
+      "energy_per_drone": 29.009126452924008,
+      "energy_swarm": 319.1003909821641,
+      "energy_from_positions": 28.961739103379855,
+      "peak_speed": 6.984880037473183,
+      "peak_accel": 2.1742313747082282,
+      "min_clearance": 1.479670175218823,
+      "min_spacing": 2.2903177848402505,
+      "max_offset_error": 3.019806626980426e-14
+    },
+    {
+      "letter": "K",
+      "planner": "rrtstar",
+      "kind": "min-time",
+      "time": 11.66007752464984,
+      "distance": 91.60071748216913,
+      "energy_per_drone": 106.42725432421022,
+      "energy_swarm": 1170.6997975663126,
+      "energy_from_positions": 106.20627778403487,
+      "peak_speed": 10.0,
+      "peak_accel": 4.0,
+      "min_clearance": 1.414690882146548,
+      "min_spacing": 2.290317784840249,
+      "max_offset_error": 3.019806626980426e-14
+    },
+    {
+      "letter": "K",
+      "planner": "rrtstar",
+      "kind": "min-energy",
+      "time": 17.49045453922097,
+      "distance": 91.60072347735198,
+      "energy_per_drone": 28.675920386722648,
+      "energy_swarm": 315.43512425394914,
+      "energy_from_positions": 28.628958196882824,
+      "peak_speed": 6.941265200608612,
+      "peak_accel": 2.1642368706144275,
+      "min_clearance": 1.4146658587118655,
+      "min_spacing": 2.290317784840249,
+      "max_offset_error": 3.019806626980426e-14
+    },
+    {
+      "letter": "W",
+      "planner": "dijkstra",
+      "kind": "min-time",
+      "time": 11.771735142246463,
+      "distance": 91.17904872741231,
+      "energy_per_drone": 110.23662340249886,
+      "energy_swarm": 1212.6028574274876,
+      "energy_from_positions": 109.97762749028955,
+      "peak_speed": 10.0,
+      "peak_accel": 4.0,
+      "min_clearance": 1.403762361608102,
+      "min_spacing": 1.674979270186806,
+      "max_offset_error": 2.1316282072803006e-14
+    },
+    {
+      "letter": "W",
+      "planner": "dijkstra",
+      "kind": "min-energy",
+      "time": 17.657897646424026,
+      "distance": 91.17905404413499,
+      "energy_per_drone": 28.527310833315376,
+      "energy_swarm": 313.8004191664691,
+      "energy_from_positions": 28.48109063596686,
+      "peak_speed": 6.870441792531506,
+      "peak_accel": 2.214798578677955,
+      "min_clearance": 1.4037817709358151,
+      "min_spacing": 1.674979270186806,
+      "max_offset_error": 2.1316282072803006e-14
+    },
+    {
+      "letter": "W",
+      "planner": "astar",
+      "kind": "min-time",
+      "time": 11.679842316985264,
+      "distance": 91.79841107017681,
+      "energy_per_drone": 107.01678211072252,
+      "energy_swarm": 1177.1846032179476,
+      "energy_from_positions": 106.7769035343933,
+      "peak_speed": 10.0,
+      "peak_accel": 4.0,
+      "min_clearance": 1.4751497383699572,
+      "min_spacing": 1.674979270186806,
+      "max_offset_error": 1.9095836023552692e-14
+    },
+    {
+      "letter": "W",
+      "planner": "astar",
+      "kind": "min-energy",
+      "time": 17.520152263356042,
+      "distance": 91.79841723895333,
+      "energy_per_drone": 28.83143797479736,
+      "energy_swarm": 317.14581772277097,
+      "energy_from_positions": 28.784342981021847,
+      "peak_speed": 6.929304861654822,
+      "peak_accel": 2.168068124369954,
+      "min_clearance": 1.4751072940696854,
+      "min_spacing": 1.674979270186806,
+      "max_offset_error": 1.9095836023552692e-14
+    },
+    {
+      "letter": "W",
+      "planner": "rrtstar",
+      "kind": "min-time",
+      "time": 11.683706217467021,
+      "distance": 91.05654561970489,
+      "energy_per_drone": 108.66506859767235,
+      "energy_swarm": 1195.315754574396,
+      "energy_from_positions": 108.41983057509017,
+      "peak_speed": 10.0,
+      "peak_accel": 4.0,
+      "min_clearance": 1.2548737865838433,
+      "min_spacing": 1.674979270186806,
+      "max_offset_error": 2.1316282072803006e-14
+    },
+    {
+      "letter": "W",
+      "planner": "rrtstar",
+      "kind": "min-energy",
+      "time": 17.52578780296209,
+      "distance": 91.05655140211837,
+      "energy_per_drone": 28.622887172754684,
+      "energy_swarm": 314.85175890030155,
+      "energy_from_positions": 28.576114796892778,
+      "peak_speed": 6.9046610173261005,
+      "peak_accel": 2.159826033715851,
+      "min_clearance": 1.2548798951099656,
+      "min_spacing": 1.674979270186806,
+      "max_offset_error": 2.1316282072803006e-14
+    }
+  ],
+  "default": {
+    "letter": "A",
+    "planner": "astar",
+    "results": {
+      "min-time": {
+        "time": 11.589945214280718,
+        "distance": 90.8994410509607,
+        "energy_per_drone": 105.93089093491531,
+        "energy_swarm": 1165.2398002840685,
+        "energy_from_positions": 105.69053229187365,
+        "peak_speed": 10.0,
+        "peak_accel": 4.0,
+        "min_clearance": 1.534719241348867,
+        "min_spacing": 1.5999999999999943,
+        "max_offset_error": 3.419486915845482e-14
+      },
+      "min-energy": {
+        "time": 17.385144487775275,
+        "distance": 90.8994469656285,
+        "energy_per_drone": 28.496748486685235,
+        "energy_swarm": 313.46423335353757,
+        "energy_from_positions": 28.449773069293418,
+        "peak_speed": 6.93649187810302,
+        "peak_accel": 2.1639421777215846,
+        "min_clearance": 1.5347182909872163,
+        "min_spacing": 1.5999999999999943,
+        "max_offset_error": 3.419486915845482e-14
+      }
+    }
+  },
+  "energy_sweep": [
+    {
+      "factor": 1.0,
+      "time": 11.589945214280718,
+      "optimal": 105.93089093491531,
+      "stretched_min_time": 105.93089093491531
+    },
+    {
+      "factor": 1.1,
+      "time": 12.74893973570879,
+      "optimal": 72.2579361684449,
+      "stretched_min_time": 79.58744623209262
+    },
+    {
+      "factor": 1.25,
+      "time": 14.487431517850897,
+      "optimal": 49.24097058395556,
+      "stretched_min_time": 54.23661615867664
+    },
+    {
+      "factor": 1.5,
+      "time": 17.384917821421077,
+      "optimal": 28.496748486685235,
+      "stretched_min_time": 31.386930647382314
+    },
+    {
+      "factor": 1.75,
+      "time": 20.282404124991256,
+      "optimal": 17.945475849294777,
+      "stretched_min_time": 19.765530670071662
+    },
+    {
+      "factor": 2.0,
+      "time": 23.179890428561436,
+      "optimal": 12.022076317733488,
+      "stretched_min_time": 13.241361366864414
+    },
+    {
+      "factor": 2.5,
+      "time": 28.974863035701794,
+      "optimal": 6.155380069702558,
+      "stretched_min_time": 6.77957701983458
+    },
+    {
+      "factor": 3.0,
+      "time": 34.76983564284215,
+      "optimal": 3.5621511770328445,
+      "stretched_min_time": 3.9233663309227893
+    }
+  ]
+}

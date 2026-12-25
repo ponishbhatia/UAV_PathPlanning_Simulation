@@ -1,121 +1,107 @@
 # Formation-Based UAV Path Planning
 
-## The Project
+A 2D simulation of 11 UAVs that fly past a circular obstacle while holding the shape of a letter.
+The path is planned with **A\*** (also **Dijkstra** and **RRT\***), smoothed with a cubic B-spline, and flown two
+ways: **minimum time** and **minimum energy**.
 
-This project implements a multi-UAV formation flight simulation in a 2D environment with obstacle avoidance. The UAV swarm follows a collision-free path generated using the A* path planning algorithm while maintaining a fixed W-shaped formation throughout the mission.
+![Formation flight](results/formation_animation.gif)
 
-The simulation compares two trajectory types:
-- Minimum-Time Trajectory
-- Minimum-Energy Trajectory
+**Full write-up with all findings, figures and proposals: [report/REPORT.md](report/REPORT.md)**
 
-The system uses 5 UAVs flying from a start point to a goal point while avoiding a circular obstacle.
-
-Important Note: 
-1) Minimum Time path is constant velocity path
-2) minimum Energy path, conditions are not given properly, hard to figure out. But smoothed out accelerations, so velocity is less at times where turning is needed.
-3) Minimum energy path should slow down at sharp turns and speed up on straight segments. I have used this by keeping cetripedal acceleration constant, which can then be kept at any appropriate number to decrease energy as much as one wants. v^2/r is kept constant, where r is the radius of curvature of the path at the point (i used gpt to code this part hehe)
-
----
-
-# Setup
+## Quick start
 
 ```bash
-git clone  https://github.com/ponishbhatia/UAV_PathPlanning_Simulation.git
-cd UAV_PathPlanning_Simulation/end_term
+git clone https://github.com/ponishbhatia/UAV_PathPlanning_Simulation.git
+cd UAV_PathPlanning_Simulation
 pip install -r requirements.txt
-```
-
----
-
-# To run
-
-```bash
 python simulate.py
 ```
 
-Running the script:
-- Generates a collision-free path using A*
-- Produces minimum-time and minimum-energy trajectories
-- Animates the UAV formation motion
-- Saves plots and GIF outputs into the `results/` directory
-- Prints trajectory metrics such as total distance, total time, and estimated energy
-
----
-
-# Role of Each Script
-
-- `map_setup.py` — Defines the 2D environment, obstacle, start point, and goal point
-- `path_planner.py` — Implements the A* algorithm for collision-free path planning
-- `trajectory.py` — Generates minimum-time and minimum-energy trajectories
-- `formation.py` — Defines UAV formation offsets and assigns drones to positions
-- `simulate.py` — Runs the complete simulation, animation, and plotting pipeline
-
----
-
-# Results
-
-## Path Planning Result
-
-![Path Plot]("end term/results/path_plot.png")
-
----
-
-## Trajectory Comparison
-
-![Trajectory Comparison]("end term/results/trajectory_comparison.png")
-
----
-
-## Observations
-
-- The minimum-time trajectory reaches the goal faster but produces larger acceleration spikes due to sharper velocity transitions.
-- The minimum-energy trajectory uses smoother velocity scaling, resulting in reduced acceleration peaks and lower estimated control effort.
-- The minimum-energy trajectory takes longer to complete but produces more stable motion.
-
----
-
-# Formation Details
-
-The UAV swarm uses a 5-drone W-shaped formation.
-
-The formation offsets relative to the centroid are:
-
-```python
-[
-    (-2, 0),
-    (-1, -1),
-    (0, 0),
-    (1, -1),
-    (2, 0)
-]
-```
-
-Each drone maintains a constant offset relative to the formation centroid throughout the flight, ensuring formation preservation during obstacle avoidance and trajectory tracking.
-
----
-
-# Output Files
-
-The simulation generates the following outputs in the `results/` folder:
-
-- `path_plot.png`
-- `trajectory_comparison.png`
-- `formation_animation_minimum)_time.gif`
-- `formation_animation_minimum_energy.gif`
-
----
-
-# Dependencies
-
-The project uses the following Python libraries:
-
-- numpy
-- matplotlib
-- scipy
-- pillow
-
-Install them using:
+No window opens. It prints a table (time, distance, energy, peak speed and acceleration, clearance, spacing)
+and writes the plots and `formation_animation.gif` to `results/`.
 
 ```bash
-pip install -r requirements.txt
+python simulate.py --letter K --planner rrtstar   # --letter A|I|T|K|W  --planner dijkstra|astar|rrtstar
+python simulate.py --all                          # all combinations, all animations, metrics.json (a few minutes)
+python -m pytest -q tests
 ```
+
+## How it works
+
+```mermaid
+flowchart LR
+    A[Letter offsets] --> B[Free space of the centre]
+    B --> C[Dijkstra / A* / RRT*]
+    C --> D[Shortcut and B-spline]
+    D --> E[Min-time]
+    D --> F[Min-energy]
+    E --> G[Simulate, measure, animate]
+    F --> G
+```
+
+- **Obstacle:** the formation only translates, so the forbidden region for its centre is the union of 11
+  shifted discs, one per drone.
+- **Min-time:** curvature speed limit, then a forward and a backward pass, with speed at most 10 and total
+  acceleration at most 4. It is time-optimal for the chosen path, not over all paths.
+- **Min-energy:** convex optimisation of the speed profile along the same path for a fixed duration.
+- **Formation:** each drone holds one fixed point of the letter, at `centre(t) + offset`. Drones start in formation.
+
+## Repository layout
+
+| Path | Contents |
+|---|---|
+| `simulate.py` | runs everything, measures, plots, animates |
+| `config.py` | every constant |
+| `map_setup.py` | obstacle, free space, reference shortest path |
+| `path_planner.py` | Dijkstra, A\*, RRT\*, shortcutting |
+| `trajectory.py` | smoothing, min-time and min-energy |
+| `formation.py` | letter shapes |
+| `results/` | plots, animations, `metrics.json` |
+| `tests/` | checks against closed-form answers and the README/report numbers |
+| `tools/` | report builder, extra measurements, audit of the old version |
+| `legacy/` | the first version, kept for comparison |
+| `report/` | full report and running log |
+
+## Results
+
+![Path](results/path_plot.png)
+
+![Speed and acceleration](results/trajectory_comparison.png)
+
+### Observation (letter A, A\*)
+
+| | Time (s) | Distance | Energy per drone | Peak speed | Peak acceleration |
+|---|---|---|---|---|---|
+| Min-time | 11.59 | 90.90 | 105.93 | 10.00 | 4.00 |
+| Min-energy | 17.39 | 90.90 | 28.50 | 6.94 | 2.16 |
+
+**Min-time is faster** by 5.80 s (33% less time). **Min-energy uses less energy**: 73% less.
+
+Most of that saving comes from allowing 50% more time (a design choice, `ENERGY_TIME_FACTOR = 1.5`).
+Simply slowing the min-time profile to 17.39 s would give 31.39; optimising the speed profile for that duration
+gives 28.50, a further 9%.
+
+![Energy against flight time](results/energy_vs_time.png)
+
+Across all 15 letter and planner combinations, min-energy uses 73% to 74% less energy than min-time.
+
+**Energy here means the integral of |a|² dt**, a measure of control effort. It leaves out the power a real
+multirotor spends just hovering, which grows with flight time, so it does not show that the slower flight saves
+battery.
+
+### Planners
+
+![All letters and planners](results/paths_all.png)
+
+Path length after shortcutting, compared with the geometric shortest path (RRT\*: mean of 20 seeds):
+
+| Letter | Shortest | Dijkstra | A\* | RRT\* |
+|---|---|---|---|---|
+| A | 91.17 | 91.48 | 91.33 | 91.98 |
+| I | 91.72 | 92.04 | 91.89 | 92.19 |
+| T | 90.49 | 90.73 | 90.68 | 91.09 |
+| K | 91.88 | 92.20 | 92.04 | 92.34 |
+| W | 91.56 | 91.91 | 92.30 | 92.22 |
+
+- Dijkstra and A\* find the same grid cost; A\* expands about a quarter to a third as many cells.
+- The 8-connected grid cannot always tell the two sides of the obstacle apart. For W, A\* passes the longer side.
